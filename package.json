@@ -1,0 +1,25 @@
+{
+  "name": "slot-game",
+  "version": "1.0.0",
+  "description": "Slot game using PixiJS",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "pixi",
+    "game",
+    "slot"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "pixi.js": "^8.6.6"
+  },
+  "devDependencies": {
+    "vite": "^7.3.1"
+  }
+}
